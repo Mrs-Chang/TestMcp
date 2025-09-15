@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "example-mcp": {
+      "url": "http://localhost:8080/mcp",
+      "description": "学习用MCP服务器 - 基于PortSwigger项目实现"
+    }
+  }
+}
+
+
+
